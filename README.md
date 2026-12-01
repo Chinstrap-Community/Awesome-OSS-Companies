@@ -5,10 +5,10 @@ This repository serves as a directory of commercial open source software (COSS) 
 The information in this repository is sourced from [Cossmology](https://cossmology.com), a platform provided by [Chinstrap Community](https://chinstrap.community) for tracking and analyzing the commercial open source software landscape. This repository is jointly maintained by [Chinstrap Community](https://chinstrap.community) and [Puter](https://puter.com).
 
 ## Browse the Full List
-**[View all 1223 companies on a single searchable page →](https://chinstrap-community.github.io/Awesome-OSS-Companies/)**
+**[View all 1222 companies on a single searchable page →](https://chinstrap-community.github.io/Awesome-OSS-Companies/)**
 The searchable page lets you filter by category or search across company names, descriptions, and technology tags — all in one place.
 ## Companies by Category
-**1223 companies** across **295 categories**
+**1222 companies** across **295 categories**
 | Category | Companies |
 |---|---|
 | [5G/4G RAN](categories/5g-4g-ran.md) | 1 |
@@ -236,7 +236,7 @@ The searchable page lets you filter by category or search across company names, 
 | [Platform Engineering](categories/platform-engineering.md) | 1 |
 | [PLM](categories/plm.md) | 1 |
 | [PostgreSQL](categories/postgresql.md) | 1 |
-| [Privacy](categories/privacy.md) | 9 |
+| [Privacy](categories/privacy.md) | 8 |
 | [Productivity](categories/productivity.md) | 5 |
 | [Project Management](categories/project-management.md) | 9 |
 | [Quantum Computing](categories/quantum-computing.md) | 2 |
